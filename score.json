@@ -1,6 +1,6 @@
 {
-  "run_id": "8fe3e83c-f856-5eb9-9c86-f0e539c9b918",
-  "run_ts": "2026-12-06T12:57:26.777417+00:00",
+  "run_id": "59e8592a-96e6-591d-b2e4-f0c8fbc02c1d",
+  "run_ts": "2026-12-07T14:48:06.411867+00:00",
   "dataset_name": "phase1",
   "score": 98.22,
   "baseline": 100.0,
@@ -400,7 +400,7 @@
   ],
   "issue_preview": [
     {
-      "run_id": "8fe3e83c-f856-5eb9-9c86-f0e539c9b918",
+      "run_id": "59e8592a-96e6-591d-b2e4-f0c8fbc02c1d",
       "table_name": "resources",
       "check_name": "resources_resource_id_unique",
       "issue_type": "duplicate",
@@ -410,7 +410,7 @@
       "recommended_fix": "Enforce DUPLICATE_PERCENTAGE for resources"
     },
     {
-      "run_id": "8fe3e83c-f856-5eb9-9c86-f0e539c9b918",
+      "run_id": "59e8592a-96e6-591d-b2e4-f0c8fbc02c1d",
       "table_name": "users",
       "check_name": "users_email_unique",
       "issue_type": "duplicate",
@@ -420,7 +420,7 @@
       "recommended_fix": "Enforce DUPLICATE_PERCENTAGE for users"
     },
     {
-      "run_id": "8fe3e83c-f856-5eb9-9c86-f0e539c9b918",
+      "run_id": "59e8592a-96e6-591d-b2e4-f0c8fbc02c1d",
       "table_name": "users",
       "check_name": "users_email_not_null",
       "issue_type": "missing",
@@ -430,7 +430,7 @@
       "recommended_fix": "Add validation on source and require email before export"
     },
     {
-      "run_id": "8fe3e83c-f856-5eb9-9c86-f0e539c9b918",
+      "run_id": "59e8592a-96e6-591d-b2e4-f0c8fbc02c1d",
       "table_name": "users",
       "check_name": "users_email_org_unique",
       "issue_type": "duplicate",
@@ -440,7 +440,7 @@
       "recommended_fix": "Enforce DUPLICATE_PERCENTAGE for users"
     },
     {
-      "run_id": "8fe3e83c-f856-5eb9-9c86-f0e539c9b918",
+      "run_id": "59e8592a-96e6-591d-b2e4-f0c8fbc02c1d",
       "table_name": "users",
       "check_name": "users_district_id_not_null",
       "issue_type": "missing",
@@ -450,5 +450,5 @@
       "recommended_fix": "Add district_id to export template and enforce ingestion join"
     }
   ],
-  "generated_at": "2026-12-06T12:57:27.597001+00:00"
+  "generated_at": "2026-12-07T14:48:07.603780+00:00"
 }

@@ -1,12 +1,12 @@
 {
-  "run_id": "6b77548b-eb56-5bed-a0ef-7a4df1799658",
-  "run_ts": "2026-12-16T00:04:16.295847+00:00",
+  "run_id": "2854d84c-f65f-5c8b-996c-2a494843cb2f",
+  "run_ts": "2026-12-16T15:08:42.086717+00:00",
   "dataset_name": "phase1",
-  "generated_at": "2026-12-16T00:04:24.110190+00:00",
+  "generated_at": "2026-12-16T15:08:52.222117+00:00",
   "commit_sha": "42150c09eac8c56c2b557f92f1ee8f2653b7479c",
   "branch": "master",
   "workflow_name": "DQ Scheduled Pipeline",
-  "workflow_run_id": "49679746128",
+  "workflow_run_id": "49828462034",
   "workflow_attempt": "1",
   "overall_score": 98.22,
   "score_threshold": 90.0,
@@ -72,7 +72,7 @@
   },
   "regression": {
     "status": "pass",
-    "generated_at": "2026-12-16T00:04:20.001408+00:00",
+    "generated_at": "2026-12-16T15:08:46.826488+00:00",
     "run_id": "f8d44371-2f34-57b6-ae7c-190fff0bfd55",
     "dataset_name": "phase1",
     "tolerance": 0.01,
@@ -95,7 +95,7 @@
     }
   },
   "coverage": {
-    "generated_at": "2026-12-16T00:04:22.775879+00:00",
+    "generated_at": "2026-12-16T15:08:50.321113+00:00",
     "line_coverage_pct": 7.18,
     "covered_lines": 161,
     "missing_lines": 1956,
@@ -186,39 +186,39 @@
     },
     {
       "name": "profile_html",
-      "path": "reports/runs/6b77548b-eb56-5bed-a0ef-7a4df1799658/profile.html",
+      "path": "reports/runs/2854d84c-f65f-5c8b-996c-2a494843cb2f/profile.html",
       "exists": false,
       "size_bytes": 0
     },
     {
       "name": "profile_html_partitioned",
-      "path": "reports/runs/run_id=6b77548b-eb56-5bed-a0ef-7a4df1799658/profile.html",
+      "path": "reports/runs/run_id=2854d84c-f65f-5c8b-996c-2a494843cb2f/profile.html",
       "exists": false,
       "size_bytes": 0
     },
     {
       "name": "archived_scorecard",
-      "path": "reports/runs/run_id=6b77548b-eb56-5bed-a0ef-7a4df1799658/index.html",
+      "path": "reports/runs/run_id=2854d84c-f65f-5c8b-996c-2a494843cb2f/index.html",
       "exists": true,
       "size_bytes": 21559
     },
     {
       "name": "archived_issues_csv",
-      "path": "reports/runs/run_id=6b77548b-eb56-5bed-a0ef-7a4df1799658/issues.csv",
+      "path": "reports/runs/run_id=2854d84c-f65f-5c8b-996c-2a494843cb2f/issues.csv",
       "exists": true,
       "size_bytes": 2866
     },
     {
       "name": "check_results_parquet",
-      "path": "data/marts/dq_check_results/run_id=6b77548b-eb56-5bed-a0ef-7a4df1799658/check_results.parquet",
+      "path": "data/marts/dq_check_results/run_id=2854d84c-f65f-5c8b-996c-2a494843cb2f/check_results.parquet",
       "exists": true,
       "size_bytes": 13876
     },
     {
       "name": "issue_log_parquet",
-      "path": "data/marts/dq_issue_log/run_id=6b77548b-eb56-5bed-a0ef-7a4df1799658/issue_log.parquet",
+      "path": "data/marts/dq_issue_log/run_id=2854d84c-f65f-5c8b-996c-2a494843cb2f/issue_log.parquet",
       "exists": true,
-      "size_bytes": 11443
+      "size_bytes": 11323
     },
     {
       "name": "issue_lifecycle_parquet",

@@ -1,7 +1,7 @@
 # DQSentry project metrics
 
-Generated: 2026-12-23T11:14:57.162267+00:00
-Run ID: `32ba01e8-2104-57ad-9710-98b87f45e6b7`
+Generated: 2026-12-24T11:13:21.849953+00:00
+Run ID: `040687f3-994c-5f11-9168-6a82eb62f6e9`
 Dataset: `phase1`
 
 ## Employer scan
@@ -59,11 +59,11 @@ Dataset: `phase1`
 - `reports/latest/security/bom.json` - missing
 - `reports/latest/security/gitleaks.json` - missing
 - `reports/latest/security/openssf-scorecard.json` - missing
-- `reports/runs/32ba01e8-2104-57ad-9710-98b87f45e6b7/profile.html` - missing
-- `reports/runs/run_id=32ba01e8-2104-57ad-9710-98b87f45e6b7/profile.html` - missing
-- `reports/runs/run_id=32ba01e8-2104-57ad-9710-98b87f45e6b7/index.html` - present
-- `reports/runs/run_id=32ba01e8-2104-57ad-9710-98b87f45e6b7/issues.csv` - present
-- `data/marts/dq_check_results/run_id=32ba01e8-2104-57ad-9710-98b87f45e6b7/check_results.parquet` - present
-- `data/marts/dq_issue_log/run_id=32ba01e8-2104-57ad-9710-98b87f45e6b7/issue_log.parquet` - present
+- `reports/runs/040687f3-994c-5f11-9168-6a82eb62f6e9/profile.html` - missing
+- `reports/runs/run_id=040687f3-994c-5f11-9168-6a82eb62f6e9/profile.html` - missing
+- `reports/runs/run_id=040687f3-994c-5f11-9168-6a82eb62f6e9/index.html` - present
+- `reports/runs/run_id=040687f3-994c-5f11-9168-6a82eb62f6e9/issues.csv` - present
+- `data/marts/dq_check_results/run_id=040687f3-994c-5f11-9168-6a82eb62f6e9/check_results.parquet` - present
+- `data/marts/dq_issue_log/run_id=040687f3-994c-5f11-9168-6a82eb62f6e9/issue_log.parquet` - present
 - `data/marts/dq_issue_lifecycle/issue_lifecycle.parquet` - present
 - `data/marts/project_metrics_history/project_metrics.parquet` - present
